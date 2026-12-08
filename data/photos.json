@@ -1,0 +1,86 @@
+[
+  {
+    "id": "1",
+    "title": "Снупи в кинотеатре",
+    "vendor_code": "111",
+    "description": "Описание 1",
+    "img": "./images/cinema snoopy.jpg"
+  },
+  {
+    "id": "2",
+    "title": "Снупи в космосе",
+    "vendor_code": "222",
+    "description": "Описание 2",
+    "img": "./images/cosmos snoopy.jpg"
+  },
+  {
+    "id": "3",
+    "title": "Художник Снупи",
+    "vendor_code": "333",
+    "description": "Описание 3",
+    "img": "./images/snoopy artist.jpg"
+  },
+  {
+    "id": "4",
+    "title": "Снупи читает книгу",
+    "vendor_code": "444",
+    "description": "Описание 4",
+    "img": "./images/snoopy book.jpg"
+  },
+  {
+    "id": "5",
+    "title": "Шеф Снупи",
+    "vendor_code": "555",
+    "description": "Описание 5",
+    "img": "./images/snoopy chef.jpg"
+  },
+  {
+    "id": "6",
+    "title": "Режиссер Снупи",
+    "vendor_code": "4446e",
+    "description": "Описание 6",
+    "img": "./images/snoopy director.jpg"
+  },
+  {
+    "id": "7",
+    "title": "Сладкоежка Снупи",
+    "vendor_code": "777",
+    "description": "Описание 7",
+    "img": "./images/snoopy food.jpg"
+  },
+  {
+    "id": "8",
+    "title": "Снупи слушает музыку",
+    "vendor_code": "888",
+    "description": "Описание 8",
+    "img": "./images/snoopy music.jpg"
+  },
+  {
+    "id": "9",
+    "title": "Парашютист Снупи",
+    "vendor_code": "999",
+    "description": "Описание 9",
+    "img": "./images/snoopy parachuting.jpg"
+  },
+  {
+    "id": "10",
+    "title": "Нерд Снупи",
+    "vendor_code": "10000",
+    "description": "Описание 10",
+    "img": "./images/study snoopy.jpg"
+  },
+  {
+    "id": "11",
+    "title": "Снупи выбирает рубашку",
+    "vendor_code": "1100",
+    "description": "Описание 11",
+    "img": "./images/snoopy wardrobe.jpg"
+  },
+  {
+    "id": "12",
+    "title": "Снупи статуя свободы",
+    "vendor_code": "1200",
+    "description": "Описание 12",
+    "img": "./images/snoopy statue of liberty.jpg"
+  }
+]
