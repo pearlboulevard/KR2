@@ -1,16 +1,47 @@
-.card-subtitle {
-  margin-top: 1.5rem;
+/* Цвета: меняешь здесь, меняется везде */
+:root {
+  --sky: #8ecae6;
+  --cream: #fffaf0;
+  --red: #d62828;
+  --yellow: #ffd166;
+  --ink: #1d3557;
 }
 
-.people {
-  align-self: center;
-  height: 300px;
-  width: fit-content;
-}
+/* Общее для всех вкладок */
+body { background-color: var(--sky); color: var(--ink); line-height: 1.7; }
+.container { padding-top: 20px; padding-bottom: 20px; }
+.card { background-color: var(--cream); border: none; border-radius: 16px; overflow: hidden; }
+header.card-header { background-color: var(--red); color: white; text-align: center; margin-bottom: 16px; }
+header h5 { font-size: 2rem; margin: 0; }
+.nav-tabs .nav-link { color: var(--ink); }
+.nav-tabs .nav-link.active { background-color: var(--yellow); }
+main.card-body { padding: 24px; }
+.card-title { margin-bottom: 20px; }
+main > .card-subtitle { font-size: 1.25rem; color: var(--red); margin: 32px 0 12px; }
+footer.card-footer { background-color: var(--yellow); text-align: center; }
+footer p { margin: 0; }
+.btn-primary { background-color: var(--red); border-color: var(--red); }
+.btn-primary:hover { background-color: var(--ink); border-color: var(--ink); }
 
-/* Прижимаем блок с оценкой к низу карточки */
-.card-bottom {
-    margin-top: auto; /* Это свойство съедает всё свободное место сверху, прижимая блок вниз */
-}
+/* Форма: узкая и по центру */
+.review-form { max-width: 500px; margin: 0 auto; }
 
-/* (Опционально) Чтобы картинки были одинаковой высоты, если они разного размера */
+/* Фото */
+#node_for_insert { padding: 16px; gap: 12px; border-radius: 16px; }
+#node_for_insert li { border-radius: 12px; }
+#node_for_insert img { height: 180px; object-fit: cover; border-radius: 8px; }
+.card-bottom { margin-top: auto; text-align: center; }
+
+/* Моя программа */
+#program-description, #program-details { white-space: pre-line; }
+#programUrl { display: block; width: fit-content; margin-top: 24px; }
+#people-list { gap: 16px; padding: 16px; border-radius: 16px; }
+#people-list .col { flex: 1 1 240px; max-width: 300px; }
+#people-list .col > div { width: 100% !important; height: 100%; text-align: center; border-radius: 12px; }
+.people { width: 100%; height: 300px; object-fit: cover; }
+
+/* Телефон */
+@media (max-width: 576px) {
+  main.card-body { padding: 16px; }
+  header h5 { font-size: 1.5rem; }
+}
