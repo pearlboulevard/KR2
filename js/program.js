@@ -24,7 +24,7 @@ fetch("./data/program.json")
               ${person.role === "Студент программы" ? `
               <a href="${person.kr1Url}" target="_blank"><br>Контрольная 1</a>
               <a href="${person.kr2Url}" target="_blank"><br>Контрольная 2</a>
-               ` : `
+              ` : `
               <a href="${person.siteUrl}" target="_blank"><br>Ссылка на страницу, сайт или репозиторий</a>`}
               
             </div>
